@@ -5,7 +5,7 @@ if status is-interactive
     starship init fish | source
     fnm env --use-on-cd --shell fish | source
 end
-if command nc -z 127.0.0.1 7890 >/dev/null 2>&1
+if command nc -z 127.0.0.1 7897 >/dev/null 2>&1
     set -gx http_proxy  http://127.0.0.1:7897
     set -gx https_proxy http://127.0.0.1:7897
     set -gx no_proxy localhost,127.0.0.1,.local
